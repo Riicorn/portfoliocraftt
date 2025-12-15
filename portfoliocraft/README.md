@@ -267,15 +267,4 @@ Built with passion, teamwork, and love.
 If you like this project, ⭐ star the repo and share it!
 
 
-## 📩 Need help?
-
-I can generate:
-
-- A complete PPT for your viva
-- Architecture diagram
-- Use-case diagrams
-- ER diagram
-- API documentation
-
-Just ask! 🚀 **shivam4918@gmail.com**
 
